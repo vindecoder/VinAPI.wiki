@@ -1,4 +1,4 @@
-Welcome to the # VIN decoder API wiki!
+Welcome to the VIN decoder API wiki!
 
 Why VIN decoder API is needed? The answer is simple. 
 
